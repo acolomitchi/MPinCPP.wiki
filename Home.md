@@ -8,7 +8,7 @@
 <br>File: `replace_type.hpp`
 <br>Implements the exercise 2.1 in ["C++ Template Metaprogramming"](http://www.barnesandnoble.com/w/c-template-metaprogramming-david-abrahams/1100834384?type=eBook) with a C++11 syntax and using variadic template parameters.
 <blockquote>
-Write a ternary metafunction `replace_type<c,x,y>` that takes an arbitrary compound type `c` as its first
+Write a ternary metafunction `replace_type&lt;c,x,y>` that takes an arbitrary compound type `c` as its first
 parameter, and replaces all occurrences of a type `x` within `c` with `y`:
 <pre>
   typedef replace_type< void*, void, int >::type t1; // int*
