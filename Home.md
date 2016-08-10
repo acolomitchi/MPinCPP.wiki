@@ -3,7 +3,7 @@
 1. <a name="arg_pack_trn"/>Template type variadic pack transformation - the `com::caffeineowl::arg_pack_trn` template
 <br>File: `arg_pack_trn.hpp`
 <br>Takes a variadic `destination` template and a `transform` (also variadic) one and returns a `type` defined as the `destination` parametrized with all the types resulted by applying the transformation
-<br>More details in &lt;&lt;HERE>>
+<br>More details in [[here|The-arg_pack_trn-template]]
 2. Type replacing - the `com::caffeineowl::replace_type` template
 <br>File: `replace_type.hpp`
 <br>Implements the exercise 2.1 in ["C++ Template Metaprogramming"](http://www.barnesandnoble.com/w/c-template-metaprogramming-david-abrahams/1100834384?type=eBook) with a C++11 syntax and using variadic template parameters.
